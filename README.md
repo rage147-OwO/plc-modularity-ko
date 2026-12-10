@@ -2,7 +2,12 @@
 
 뮌헨공대 Birgit Vogel-Heuser 교수의 SE 2018 발표자료입니다. 기계·플랜트 제조 기업의 PLC 소프트웨어에서 **모듈화와 재사용이 실제로 어떻게 이루어지는지**를 분석합니다. 모듈화(MMOD), 품질·테스트(MTEST), 시운전·운영·유지보수(MOP)를 나누어 살펴보고, 설문 16건과 전문가의 사례·코드 분석을 함께 사용합니다.
 
-[대표 슬라이드](#대표-슬라이드) · [한국어 전문 미리보기 (18쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/plc-modularity-ko/raw/refs/heads/main/plc-modularity-ko.pdf)
+[영상 강의](#영상-강의) · [대표 슬라이드](#대표-슬라이드) · [한국어 전문 미리보기 (18쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/plc-modularity-ko/raw/refs/heads/main/plc-modularity-ko.pdf)
+
+## 영상 강의
+
+- **Jakob Sagatowski의 TwinCAT 3 PLC 강의**는 함수 블록과 인터페이스를 이용한 모듈화, PLC 프로젝트의 버전 관리를 다룹니다. [전체 재생목록](https://www.youtube.com/playlist?list=PLimaF0nZKYHz3I3kFP4myaAYjmYk1SowO) · [함수 블록 6a](https://www.youtube.com/watch?v=kd3NY7-IHRk) · [인터페이스 6b](https://www.youtube.com/watch?v=phpFd2UIFwo) · [버전 관리 13강](https://www.youtube.com/watch?v=1g6eYnlzKtA)
+- **Siemens의 모듈화 영상 모음**에서는 TIA Portal·SIMATIC AX의 표준 모듈 만들기, 라이브러리 배포와 버전 관리, 모듈 간 의존성 관리를 볼 수 있습니다. [Siemens Modularization 영상 모음](https://contentpath.siemens.com/efficient_engineering/en_modularization) · [TIA University 실습 영상](https://www.siemens.com/en-us/training/tia-university/)
 
 ## 발표자료 구성
 
