@@ -1,12 +1,12 @@
 # PLC 제어 소프트웨어의 모듈화 — 한국어 전문
 
-[한국어 번역 PDF (18쪽)](./plc-modularity-ko.pdf)
+[자료 안내와 목차](./README.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/plc-modularity-ko/raw/refs/heads/main/plc-modularity-ko.pdf)
 
-한국어 번역 PDF를 쪽 순서대로 옮겼습니다. 그림·표·도표는 각 쪽의 **페이지 이미지**를 펼치면 PDF에 실린 모습으로 볼 수 있습니다. 본문의 줄바꿈과 반복되는 머리글·바닥글을 정리했습니다.
+18쪽의 본문을 PDF 순서대로 옮겼습니다. 쪽마다 표와 도식이 포함된 슬라이드 이미지를 싣고, 본문 텍스트도 함께 제공했습니다.
 
 Birgit Vogel-Heuser, *Modularity and Architecture of PLC-based Software for Automated Production Systems: An Analysis in Industrial Companies*, SE 2018. [뮌헨공대 원본 발표자료](https://www.mec.ed.tum.de/fileadmin/w00cbp/ais/Temp/Modularity_and_architecture_of_PLC-based_software.pdf)
 
-반복되는 머리글과 바닥글에는 뮌헨공대 기계공학부 AIS 연구실, © AIS, 발표자 및 행사 정보가 있습니다.
+<a name="p01"></a>
 
 ## 1쪽 · 자동화 생산 시스템용 PLC 소프트웨어의 모듈화와 아키텍처 산업 현장 분석
 
@@ -29,12 +29,9 @@ www.ais.mw.tum.de; vogel-heuser@tum.de
 
 B. Vogel-Heuser, J. Fischer, S. Feldmann, S. Ulewicz and S. Rösch. "Modularity and Architecture of PLC-based Software for Automated Production Systems: An analysis in industrial companies", Journal of Systems and Software (JSS), vol. 131, pp. 35-62, May 2017.
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 1쪽](./pages/01.webp)
 
-</details>
+<a name="p02"></a>
 
 ## 2쪽 · 자동화 생산 시스템(aPS)의 기술적 제약과 연구 동기
 
@@ -176,12 +173,9 @@ LDN Var1 ANDN Var 2 ANDN Var3 ST OUT
 
 . . .
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 2쪽](./pages/02.webp)
 
-</details>
+<a name="p03"></a>
 
 ## 3쪽 · 자동화 생산 시스템(aPS) 소프트웨어 성숙도(SWMAT4aPS) 벤치마크 프로세스
 
@@ -288,12 +282,9 @@ LDN Var1 ANDN Var 2 ANDN Var3 ST OUT
 
 기계 및 플랜트 제조 분야의 세계 선도 기업 16곳(사례 연구 4건 포함)
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 3쪽](./pages/03.webp)
 
-</details>
+<a name="p04"></a>
 
 ## 4쪽 · 연구 질문과 가설
 
@@ -375,12 +366,9 @@ Q&amp;E
 
 거버넌스 수준이 높을수록 소프트웨어 아키텍처와 코드 그래프가 성숙하고 MMOD도 높아진다(H4.4).
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 4쪽](./pages/04.webp)
 
-</details>
+<a name="p05"></a>
 
 ## 5쪽 · SWMAT4aPS 검증(RQ1)
 
@@ -424,12 +412,9 @@ MOP
 
 평균의 비교
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 5쪽](./pages/05.webp)
 
-</details>
+<a name="p06"></a>
 
 ## 6쪽 · 소프트웨어 성숙도의 주요 약점은 어느 단계에서
 
@@ -439,12 +424,9 @@ H3.3: 플랜트 제조에서는 현장 변경이 필요하므로 기계 및 플�
 
 기계 제조업(a)과 플랜트 제조업(b)의 라이브러리 요소 릴리스 절차(워크플로)
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 6쪽](./pages/06.webp)
 
-</details>
+<a name="p07"></a>
 
 ## 7쪽 · 소프트웨어 성숙도의 주요 약점은 어느 단계에서
 
@@ -452,12 +434,9 @@ H3.3: 플랜트 제조에서는 현장 변경이 필요하므로 기계 및 플�
 
 H3.4: 도구 체인 지원의 약점(기계 제조업체 평균)은 연속 통합, 코드 생성 또는 버전 관리 등 특정 측면에서 파악할 수 있다.
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 7쪽](./pages/07.webp)
 
-</details>
+<a name="p08"></a>
 
 ## 8쪽 · 재사용의 전제 조건
 
@@ -504,12 +483,9 @@ H3.5: 적절한 모듈 라이브러리, 라이브러리 구성요소의 릴리�
 
 \*\*. 상관관계는 유의수준 0.01에서 유의함(양측 검정). \*. 상관관계는 유의수준 0.05에서 유의함(양측 검정).
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 8쪽](./pages/08.webp)
 
-</details>
+<a name="p09"></a>
 
 ## 9쪽 · 전문가 분석 결과
 
@@ -561,12 +537,9 @@ H4.2: 산업계에는 코드 구성 방식이 여러 가지 있으며, 이를 �
 
 Birgit Vogel‑Heuser 교수 | 자동화 및 정보시스템 연구실 | 2017년 7월 4일
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 9쪽](./pages/09.webp)
 
-</details>
+<a name="p10"></a>
 
 ## 10쪽
 
@@ -620,12 +593,9 @@ H4.4: 다음 기준을 더 잘 충족할수록 거버넌스 수준이 높고 소
 
 엄격한 트리 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 10쪽](./pages/10.webp)
 
-</details>
+<a name="p11"></a>
 
 ## 11쪽 · 연구 질문 및 가설 결과
 
@@ -697,12 +667,9 @@ Q&amp;E
 
 (H4.4)
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 11쪽](./pages/11.webp)
 
-</details>
+<a name="p12"></a>
 
 ## 12쪽 · 산업 현장의 소프트웨어 개발 현황
 
@@ -720,12 +687,9 @@ IEC 61131‑3 IL 사용 전역 변수 간 데이터 교환으로 구현한 인�
 
 애플리케이션으로 평가 모듈화 수준 소프트웨어 프로젝트 구현 표준 라이브러리 블록 수 라이브러리 블록 릴리스 절차 버전 관리 도구를 사용하는 분야 변형 관리 도구 사용 템플릿 기반 자동 구성 사용 템플릿 사용
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 12쪽](./pages/12.webp)
 
-</details>
+<a name="p13"></a>
 
 ## 13쪽 · SWMAT4aPS 벤치마크 프로세스: 강점과 약점을
 
@@ -827,12 +791,9 @@ IEC 61131‑3 IL 사용 전역 변수 간 데이터 교환으로 구현한 인�
 
 ‑ 향후 계획: 국제 설문조사
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 13쪽](./pages/13.webp)
 
-</details>
+<a name="p14"></a>
 
 ## 14쪽 · 감사합니다! 경청해 주셔서
 
@@ -844,12 +805,9 @@ http://www.ais.mw.tum.de vogel-heuser@tum.de
 
 B. Vogel-Heuser, J. Fischer, S. Feldmann, S. Ulewicz and S. Rösch. "Modularity and Architecture of PLC-based Software for Automated Production Systems: An analysis in industrial companies", Journal of Systems and Software (JSS), vol. 131, pp. 35-62, May 2017.
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 14쪽](./pages/14.webp)
 
-</details>
+<a name="p15"></a>
 
 ## 15쪽 · 1차 설문 문항
 
@@ -878,12 +836,9 @@ premises)?
 
 Prof. Dr.-Ing. Birgit Vogel-Heuser | Lehrstuhl für Automatisierung und Informationssysteme
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 15쪽](./pages/15.webp)
 
-</details>
+<a name="p16"></a>
 
 ## 16쪽 · 1차 설문 문항
 
@@ -908,12 +863,9 @@ Prof. Dr.-Ing. Birgit Vogel-Heuser | Lehrstuhl für Automatisierung und Informat
 - 회사에서 코드 생성에 어떤 도구/모델을 사용합니까?
 - 템플릿 기반으로 라이브러리에서 프로젝트를 자동 구성합니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 16쪽](./pages/16.webp)
 
-</details>
+<a name="p17"></a>
 
 ## 17쪽 · 1차 설문 문항
 
@@ -948,12 +900,9 @@ because of insufficient answers)
 - 소프트웨어의 각 계층에서 어떤 프로그래밍 언어를 사용합니까?
 - 애플리케이션에서 자동 제어가 가장 중요한 기술 작업은 무엇입니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 17쪽](./pages/17.webp)
 
-</details>
+<a name="p18"></a>
 
 ## 18쪽 · 인더스트리 4.0을 향하여
 
@@ -970,9 +919,4 @@ o
 
 - 소프트웨어 엔지니어링 또는 워크플로 특성의 약점을 파악하기 위한 진단 도구나 프로세스가 필요하다. 에서
 
-<details>
-<summary>페이지 이미지</summary>
-
 ![한국어 번역 PDF 18쪽](./pages/18.webp)
-
-</details>
