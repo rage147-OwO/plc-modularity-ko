@@ -2,7 +2,7 @@
 
 뮌헨공대 Birgit Vogel-Heuser 교수의 SE 2018 발표자료를 한국어로 번역한 PDF입니다. 장비·플랜트 제조 기업의 PLC 소프트웨어에서 모듈화와 재사용을 어떻게 분석했는지 설명합니다.
 
-[한국어 번역 PDF (18쪽)](./plc-modularity-ko.pdf)
+[한국어 번역 PDF (18쪽)](./plc-modularity-ko.pdf) · [한국어 전문 Markdown (18쪽)](./full-text-ko.md)
 
 ## 먼저 볼 쪽
 
