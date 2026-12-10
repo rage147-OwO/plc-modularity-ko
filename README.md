@@ -2,7 +2,7 @@
 
 뮌헨공대 Birgit Vogel-Heuser 교수의 SE 2018 발표자료입니다. 기계·플랜트 제조 기업의 PLC 소프트웨어에서 **모듈화와 재사용이 실제로 어떻게 이루어지는지**를 분석합니다. 모듈화(MMOD), 품질·테스트(MTEST), 시운전·운영·유지보수(MOP)를 나누어 살펴보고, 설문 16건과 전문가의 사례·코드 분석을 함께 사용합니다.
 
-[한국어 전문 미리보기 (18쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/plc-modularity-ko/raw/refs/heads/main/plc-modularity-ko.pdf)
+[대표 슬라이드](#대표-슬라이드) · [한국어 전문 미리보기 (18쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/plc-modularity-ko/raw/refs/heads/main/plc-modularity-ko.pdf)
 
 ## 발표자료 구성
 
@@ -15,6 +15,19 @@
 | [10쪽](./full-text-ko.md#p10) | 거버넌스 수준, 분해성·조합성·이해가능성·보호 수준, 교차 호출과 트리형 호출 그래프 비교 |
 | [11쪽](./full-text-ko.md#p11)–[14쪽](./full-text-ko.md#p14) | 가설 검증 결과, 산업 현장의 소프트웨어 개발 현황, 후속 연구 |
 | [15쪽](./full-text-ko.md#p15)–[18쪽](./full-text-ko.md#p18) | 개발·현장 인력, 코드 규모, 라이브러리·테스트·현장 버전 관리에 관한 설문 문항과 결론 |
+
+## 대표 슬라이드
+
+이미지를 누르면 해당 쪽의 본문과 큰 이미지를 볼 수 있습니다.
+
+| 연구와 진단 방법 | 현장 설계와 운영 사례 |
+| --- | --- |
+| [![자동화 생산 시스템의 PLC 제약과 연구 동기](./pages/02.webp)](./full-text-ko.md#p02)<br>**2쪽 · PLC의 실시간 주기와 온라인 변경** | [![기계 제조업과 플랜트 제조업의 라이브러리 릴리스 절차](./pages/06.webp)](./full-text-ko.md#p06)<br>**6쪽 · 라이브러리 릴리스 절차 비교** |
+| [![자동화 생산 시스템 소프트웨어 성숙도 벤치마크 절차](./pages/03.webp)](./full-text-ko.md#p03)<br>**3쪽 · 설문과 전문가 분석 절차** | [![연속 통합, 코드 생성, 버전 관리 도구 체인의 약점](./pages/07.webp)](./full-text-ko.md#p07)<br>**7쪽 · 도구 체인에서 확인한 약점** |
+| [![PLC 모듈화 연구 질문과 가설](./pages/04.webp)](./full-text-ko.md#p04)<br>**4쪽 · 연구 질문과 가설** | [![라이브러리와 버전 관리 등 재사용 전제 조건](./pages/08.webp)](./full-text-ko.md#p08)<br>**8쪽 · 라이브러리와 버전 관리의 역할** |
+| [![모듈화 성숙도 벤치마크의 검증 결과](./pages/05.webp)](./full-text-ko.md#p05)<br>**5쪽 · 성숙도 평가 방법의 검증** | [![PLC 코드의 템플릿 기반 구성과 파라미터 기반 구성](./pages/09.webp)](./full-text-ko.md#p09)<br>**9쪽 · 템플릿과 파라미터 기반 구성 비교** |
+| [![PLC 모듈화 연구 가설의 검증 결과](./pages/11.webp)](./full-text-ko.md#p11)<br>**11쪽 · 가설별 검증 결과** | [![교차 호출이 잦은 구조와 트리형 구조의 호출 그래프](./pages/10.webp)](./full-text-ko.md#p10)<br>**10쪽 · 교차 호출과 트리형 호출 비교** |
+| [![모듈화 성숙도를 평가하는 설문 문항](./pages/16.webp)](./full-text-ko.md#p16)<br>**16쪽 · 모듈화 점검 문항** | [![품질과 테스트 및 시운전과 유지보수 평가 문항](./pages/17.webp)](./full-text-ko.md#p17)<br>**17쪽 · 테스트와 현장 유지보수 점검 문항** |
 
 ## 설비 SW 현황에 적용할 질문
 
